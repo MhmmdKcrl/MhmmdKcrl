@@ -1,10 +1,10 @@
 # Hi there, I'm Mahammad Kocharli 👋
 
-### Aspiring Data Analyst | Computer Science Graduate
+### Junior Data Analyst | Computer Science Graduate
 
-I'm a Computer Science graduate with a growing passion for data analytics, problem-solving, and turning raw data into meaningful insights.
+I'm a Computer Science graduate building a career in data analytics. I enjoy working with data, exploring patterns, and turning raw information into clear insights that support better decisions.
 
-I am currently developing my skills in data analysis and business intelligence through hands-on projects, practical exercises, and continuous learning.
+I am developing my skills through structured learning and hands-on projects in SQL, Excel, Power BI, Python, and Statistics.
 
 ## 🎓 Education
 
@@ -14,38 +14,39 @@ Azerbaijan State Oil and Industry University (ASOIU)
 
 ## 🛠️ Technical Skills
 
-- **SQL:** Oracle SQL, Joins, Subqueries, Aggregate Functions, Window Functions
-- **Power BI:** DAX, Data Modeling, Interactive Dashboards, Data Visualization
-- **Excel:** Data Cleaning, Lookup Functions, Data Analysis
-- **Python:** Fundamentals and ongoing learning
+- **SQL:** Oracle SQL, joins, subqueries, aggregate functions, window functions
+- **Power BI:** DAX, data modelling, interactive dashboards, data visualization
+- **Excel:** Data cleaning, lookup functions, data analysis
+- **Power Query:** Data transformation and preparation
+- **Python:** Python fundamentals, pandas, NumPy, Matplotlib
 
 ## 📊 Projects
 
 ### Power BI Portfolio
 
-A collection of interactive dashboards and practical Power BI projects.
+Interactive dashboards and business intelligence projects:
 
+- [Toyota Sales Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Toyota-Sales-Analytics)
 - [Netflix Content Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Netflix-Content-Analytics)
-- More projects coming soon!
+- [Power BI Portfolio Repository](https://github.com/MhmmdKcrl/power-bi-portfolio)
 
-### SQL Portfolio
+### Other Areas
 
-Oracle SQL exercises and database analysis projects — coming soon.
+- **SQL Portfolio:** Oracle SQL exercises and database analysis projects — in progress
+- **Python Portfolio:** Python practice and data analysis projects — in progress
 
-### Python Portfolio
+## 📚 Learning & Development
 
-Python-based data analysis projects — coming soon.
-
-## 📚 Currently Learning
-
+- Data Analytics Scholarship Program — Innab School (in progress)
 - Python for Data Analysis
-- Statistics
+- Statistics and Business Analytics
 - Exploratory Data Analysis (EDA)
-- Data Analytics and Business Intelligence
 
-## 🎯 Career Goal
+## 🔗 Connect
 
-My goal is to become a professional Data Analyst, continuously improve my analytical and technical skills, and contribute to data-driven decision-making.
+- [LinkedIn](https://linkedin.com/in/mahammad-kocharli)
+- [GitHub](https://github.com/MhmmdKcrl)
+- [HackerRank](https://hackerrank.com/mhmmdkcrl)
 
 ---
 
