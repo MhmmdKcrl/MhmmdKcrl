@@ -29,6 +29,7 @@ Interactive dashboards and business intelligence projects:
 - [Toyota Sales Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Toyota-Sales-Analytics) — regional sales and stock analysis
 - [Netflix Content Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Netflix-Content-Analytics) — content catalogue analysis and DAX practice
 - [Coffee Shop Sales Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Coffee-Shop-Sales-Analytics) — sales, profit, store, city, customer, and category analysis
+- [Customer Sales Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Customer-Sales-Analytics) — customer and sales analysis, including data cleaning and transformation with Power Query Editor
 - [Power BI Portfolio Repository](https://github.com/MhmmdKcrl/power-bi-portfolio)
 
 ### Other Areas
