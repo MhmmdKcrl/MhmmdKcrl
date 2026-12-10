@@ -26,6 +26,7 @@ Azerbaijan State Oil and Industry University (ASOIU)
 
 Interactive dashboards and business intelligence projects:
 
+- [Coffee Shop Sales Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Coffee-Shop-Sales-Analytics)
 - [Toyota Sales Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Toyota-Sales-Analytics)
 - [Netflix Content Analytics](https://github.com/MhmmdKcrl/power-bi-portfolio/tree/main/Netflix-Content-Analytics)
 - [Power BI Portfolio Repository](https://github.com/MhmmdKcrl/power-bi-portfolio)
